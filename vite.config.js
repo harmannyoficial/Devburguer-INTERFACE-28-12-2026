@@ -4,6 +4,7 @@ import react from '@vitejs/plugin-react';
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/Devburguer-INTERFACE-28-12-2026/',
   plugins: [react()],
 });
 
