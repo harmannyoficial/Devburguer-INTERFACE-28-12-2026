@@ -7,7 +7,7 @@ export default defineConfig({
   plugins: [react()],
 });
 
-/* 
+/*  
 ESSE CODIGO É PARA GERA UM 
 TOKEN DE SEGURANÇA PARA PODER RODAR O PROJETO .
 CASO QUEIRA USAR É SO TROCAR O CODIGO ATUAL 
