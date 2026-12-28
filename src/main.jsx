@@ -17,7 +17,7 @@ createRoot(document.getElementById('root')).render(
     <ThemeProvider theme={standardTheme}>
       <AppProvider>
         <Elements stripe={stripePromise}>
-          <BrowserRouter>
+          <BrowserRouter basename="/Devburguer-INTERFACE-28-12-2026">
             <Router />
           </BrowserRouter>
         </Elements>
